@@ -9,7 +9,7 @@
     <br><br>
 </div>
 
-### Installation (local worlds)
+## Installation (local worlds)
 
 1. Pick a world you wish to install UAC on, otherwise create a new one.
 
@@ -21,7 +21,7 @@
 
     Ignore this step if you're willing to upload the world to UAC.
 
-### Installation (realms)
+## Installation (realms)
 
 1. Pick a world you wish to install UAC on, otherwise create a new one.
 
