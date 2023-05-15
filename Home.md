@@ -35,4 +35,31 @@
 
 4. Join the realm and type `!auth` to gain a one-time access to UAC and follow the instruction given.
 
-After applying UAC, do not remove / disable UAC as it will cause issues.
+## Compiling
+
+Pesequities:
+
+- [Node.js](https://nodejs.org/)
+- [TypeScript](https://www.npmjs.com/package/typescript)
+
+To compile script files: run `tsc -p dev/tsconfig.json`.
+
+To watch script file changes: run `tsc -w -p dev/tsconfig.json`
+
+To update the compiled script, copy the `pack` (output) folder to the following destination:
+
+- Release: `%localappdata%\Packages\Microsoft.MinecraftUWP_8wekyb3d8bbwe\LocalState\games\com.mojang\development_behavior_packs`
+- Preview: `%localappdata%\Packages\Microsoft.MinecraftWindowsBeta_8wekyb3d8bbwe\LocalState\games\com.mojang\development_behavior_packs`
+
+The pack will not be cloned into individual worlds when applied and acts as a _pack source_ for all worlds. If you did not want this to happen, change the `development_behavior_packs` to `behavior_packs`.
+
+An utility file (`util.bat`) is provided to do the job easier.
+
+- `compile` compiles the script files, it is the same as running `tsc -p dev/tsconfig.json`
+- `watch` watches for script file changes, it is the same as running `tsc -w -p dev/tsconfig.json`
+- `ur` copies the `pack` folder into the release destination
+- `up` copies the `pack` folder into the preview destination
+- `cls` clears the input
+- `exit` exits the input
+
+Individual commands can be called instantly without the need to open the input (e.g. `util.bat watch`).
