@@ -9,16 +9,22 @@
 
 ## Authorization
 
-In SE3 and UAC, there are 2 ways to obtain access to UAC:
+In SE3 and UAC, there are 3 ways to obtain access to UAC:
 
-1. Through the `!auth` command
+1. Having OP in a world
+
+    By default, the configured permission level set for Minecraft OP is `100`.
+
+    **Note that this does not work in Realms.** For BDS, this requires `op-permission-level` to be set to `2`, `3`, or `4`.
+
+2. Through the `!auth` command
 
     This command is intended to be used for realms, in which case the OP detection does not work. This command is a one-time use by anyone.
 
     If an operator uses this command, the command will be deleted and nothing else happens.
     Otherwise, this command will request you to add a tag provided. If success, a new random permission key will be created will permission level 100, and the command will be deleted.
 
-2. Through the `!op` command
+3. Through the `!op` command
 
     This command allows you to enter the permission key set by the realm / server owner given to you.
     This is different from gaining access by having OP in a world - it has its own permission level set different from the OP permission level.
