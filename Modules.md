@@ -32,7 +32,7 @@ Related commands: `!ban`, `!unban`, `!banlist`
 
 ## Module: Block Access (Disabled by default)
 
-This module checks for player permission when placing / breaking a block by testing for player gaemode, allow, deny, and border blocks in the Y direction of the placed block. **Enabling this can cause lag.**
+This module checks for player permission when placing / breaking a block by testing for player gamemode, allow, deny, and border blocks in the Y direction of the placed block. **Enabling this can cause lag.**
 
 ## Module: Blacklist
 
@@ -54,7 +54,7 @@ This module has potential for causing many false-flags, especially during lag.
 
 ## Module: Crasher (Disabled by default, deprecated)
 
-This module automatically takes automod action when someone goes beyong safe distance of a world (50331647). In the recent versions, this hack no longer works.
+This module automatically takes automod action when someone goes beyond safe distance of a world (50331647). In the recent versions, this hack no longer works.
 
 ## Module: Freeze (Passive)
 
