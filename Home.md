@@ -23,13 +23,23 @@
 
 ## Installation (realms)
 
-1. Pick a world you wish to install UAC on, otherwise create a new one.
+Uploading to Realm:
 
-2. On the experimental section, enable Beta-API.
+1. Follow the installation guide on local world __without gaining access__.
 
-    If realm does NOT support enabling experimental features, you'll have to download the world, enable Beta-API experimental feature, and replace your realm world with the world.
+2. In your realm, replace the world with the new world.
 
-    If you're creating a new world from realm and cannot find / enable the experimental feature, you'll have to follow the installation guide on local worlds **without applying UAC** and upload your world from there.
+From Realm:
+
+1. Pick a realm you wish to install UAC on.
+
+2. If the experimental Beta-API is not enabled, or you are not sure if it's enabled:
+
+    1. Download the world.
+
+    2. In the downloaded world, on the experimental section, enable Beta-API.
+
+    3. In your realm, replace the world with the one you just downloaded.
 
 3. On the behavior packs section, apply Unity Anticheat.
 
