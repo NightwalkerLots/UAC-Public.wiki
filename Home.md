@@ -37,7 +37,7 @@
 
 ## Compiling
 
-Pesequities:
+Prerequisites:
 
 - [Node.js](https://nodejs.org/)
 - [TypeScript](https://www.npmjs.com/package/typescript)
